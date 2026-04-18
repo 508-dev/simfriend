@@ -1,0 +1,15 @@
+idf_component_register(
+    SRCS
+        "main.c"
+        "../../src/core/pet.c"
+        "../../src/core/render.c"
+        "../../src/core/game.c"
+        "../components/hal/hal_display.c"
+        "../components/hal/hal_input.c"
+        "../components/hal/hal_audio.c"
+        "../components/hal/hal_storage.c"
+        "../components/hal/hal_timing.c"
+    INCLUDE_DIRS
+        "../../src"
+        "../components/hal"
+)
